@@ -479,7 +479,10 @@ main.wrap {
 }
 
 .post-figure img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 680px;
+  margin: 0 auto;
   border-radius: var(--radius);
   border: 1px solid var(--border);
 }
