@@ -2,7 +2,7 @@
 layout: post
 title: "오픈AI·구글·앤스로픽, 한국 'AI 보안' 시장서 정면 승부… 소버린 AI 과제는?"
 date: 2026-12-18 09:00:00 +0900
-categories: [IT]
+categories: [IT 트렌드]
 tags: [IT뉴스, AI보안, 오픈AI, 구글제미나이, 소버린AI, 사이버보안, 모두의AI, 테크트렌드]
 description: "오픈AI·구글·앤스로픽이 한국 AI 보안 시장에서 경쟁을 벌였습니다. 글로벌 AI 비서 상륙과 소버린 AI, 데이터 주권의 과제를 정리했습니다."
 image: /assets/images/2026-12-18/blog-it-20261218.png

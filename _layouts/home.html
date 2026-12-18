@@ -6,28 +6,94 @@ layout: default
   <p class="hero__desc">{{ site.description }}</p>
 </section>
 
-<section class="post-list" aria-label="최신 글">
-  <h2 class="section-title">최신 글</h2>
-  {% for post in site.posts %}
-  <article class="post-card">
-    {% if post.image %}
-    <a class="post-card__thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
-      <img src="{{ post.image | relative_url }}" alt="" loading="lazy">
-    </a>
-    {% endif %}
-    <div class="post-card__body">
-      <div class="post-card__meta">
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
-        {% if post.categories.size > 0 %}
-        <span class="badge">{{ post.categories | join: " · " }}</span>
-        {% endif %}
-      </div>
-      <h3 class="post-card__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-      <p class="post-card__excerpt">{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 150 }}</p>
-      <a class="post-card__more" href="{{ post.url | relative_url }}">더 읽기 <span aria-hidden="true">→</span></a>
+<section class="post-list-section" aria-label="최신 글">
+  <div class="post-list__header">
+    <h2 class="section-title">최신 글</h2>
+    <div class="category-filter" role="group" aria-label="카테고리 필터">
+      <button type="button" class="category-filter__tab is-active" data-category-filter="all" aria-pressed="true">전체</button>
+      <button type="button" class="category-filter__tab" data-category-filter="야구" aria-pressed="false">야구</button>
+      <button type="button" class="category-filter__tab" data-category-filter="IT 트렌드" aria-pressed="false">IT 트렌드</button>
+      <button type="button" class="category-filter__tab" data-category-filter="개발 노트" aria-pressed="false">개발 노트</button>
     </div>
-  </article>
-  {% else %}
-  <p class="empty">아직 발행된 글이 없습니다.</p>
-  {% endfor %}
+  </div>
+
+  <div class="post-list" id="post-list">
+    {% for post in site.posts %}
+    <article class="post-card" data-categories="{{ post.categories | join: ',' | escape }}">
+      {% if post.image %}
+      <a class="post-card__thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        <img src="{{ post.image | relative_url }}" alt="" loading="lazy">
+      </a>
+      {% endif %}
+      <div class="post-card__body">
+        <div class="post-card__meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+          {% if post.categories.size > 0 %}
+          <span class="badge">{{ post.categories | join: " · " }}</span>
+          {% endif %}
+        </div>
+        <h3 class="post-card__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p class="post-card__excerpt">{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 150 }}</p>
+        <a class="post-card__more" href="{{ post.url | relative_url }}">더 읽기 <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    {% else %}
+    <p class="empty">아직 발행된 글이 없습니다.</p>
+    {% endfor %}
+    <p class="empty post-list__empty" id="post-list-empty" role="status" hidden>아직 등록된 글이 없습니다. 곧 새 글이 올라옵니다.</p>
+  </div>
 </section>
+
+<script>
+  (function () {
+    var filterBar = document.querySelector('.category-filter');
+    var list = document.getElementById('post-list');
+    if (!filterBar || !list) return;
+
+    var tabs = Array.prototype.slice.call(filterBar.querySelectorAll('[data-category-filter]'));
+    var cards = Array.prototype.slice.call(list.querySelectorAll('.post-card'));
+    var empty = document.getElementById('post-list-empty');
+
+    function applyFilter(filter, animate) {
+      var visibleCount = 0;
+
+      tabs.forEach(function (tab) {
+        var isActive = tab.getAttribute('data-category-filter') === filter;
+        tab.classList.toggle('is-active', isActive);
+        tab.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+
+      cards.forEach(function (card) {
+        var categories = (card.getAttribute('data-categories') || '').split(',').map(function (value) {
+          return value.trim();
+        }).filter(Boolean);
+        var show = filter === 'all' || categories.indexOf(filter) !== -1;
+
+        if (show) {
+          visibleCount += 1;
+          if (animate) {
+            card.classList.remove('is-enter');
+            void card.offsetWidth;
+            card.classList.add('is-enter');
+          }
+          card.hidden = false;
+        } else {
+          card.hidden = true;
+          card.classList.remove('is-enter');
+        }
+      });
+
+      if (empty) {
+        empty.hidden = visibleCount > 0;
+      }
+    }
+
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        applyFilter(tab.getAttribute('data-category-filter'), true);
+      });
+    });
+
+    applyFilter('all', false);
+  })();
+</script>

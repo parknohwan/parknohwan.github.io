@@ -230,6 +230,65 @@ main.wrap {
   letter-spacing: 0.02em;
 }
 
+.post-list__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-bottom: 18px;
+}
+
+.post-list__header .section-title {
+  margin: 0;
+}
+
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.category-filter__tab {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.category-filter__tab:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.category-filter__tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.category-filter__tab.is-active,
+.category-filter__tab[aria-pressed="true"] {
+  color: var(--accent-contrast);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.category-filter__tab.is-active:hover,
+.category-filter__tab[aria-pressed="true"]:hover {
+  color: var(--accent-contrast);
+  background: var(--accent);
+}
+
 .post-list {
   display: flex;
   flex-direction: column;
@@ -250,6 +309,26 @@ main.wrap {
 
 .post-card:hover {
   transform: translateY(-2px);
+}
+
+.post-card[hidden] {
+  display: none;
+}
+
+.post-card.is-enter {
+  animation: post-card-in 0.22s ease;
+}
+
+@keyframes post-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .post-card__thumb {
@@ -325,6 +404,12 @@ main.wrap {
 }
 
 @media (max-width: 640px) {
+  .post-list__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
   .post-card {
     grid-template-columns: 1fr;
   }
@@ -336,6 +421,21 @@ main.wrap {
   .post-card__body {
     padding: 0 16px 16px;
   }
+}
+
+.empty {
+  margin: 0;
+  padding: 26px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  background: var(--bg-soft);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+}
+
+.post-list__empty[hidden] {
+  display: none;
 }
 
 /* --------------------------------------------------------------------------
@@ -644,5 +744,9 @@ main.wrap {
   * {
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+
+  .post-card.is-enter {
+    animation: none;
   }
 }
