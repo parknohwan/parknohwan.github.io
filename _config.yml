@@ -1,0 +1,44 @@
+title: "환이의 야구 & IT 노트"
+description: "KIA 타이거즈 야구 소식과 IT·AI 트렌드를 매일 정리하는 개인 블로그입니다."
+lang: ko
+locale: ko_KR
+timezone: Asia/Seoul
+url: "https://parknohwan.github.io"
+baseurl: ""
+repository: parknohwan/parknohwan.github.io
+
+author:
+  name: "박노환"
+
+# GitHub Pages(legacy build)에서 지원하는 플러그인만 사용합니다.
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# 글 주소: /posts/{파일명 slug}/
+permalink: /posts/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+# Google AdSense: 승인 후 발급받은 게시자 ID(ca-pub-...)를 입력하면
+# 광고 스크립트와 본문 광고 단위가 자동으로 삽입됩니다.
+google_adsense_id: ""

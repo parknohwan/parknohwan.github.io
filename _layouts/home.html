@@ -1,0 +1,33 @@
+---
+layout: default
+---
+<section class="hero">
+  <h1 class="hero__title">{{ site.title }}</h1>
+  <p class="hero__desc">{{ site.description }}</p>
+</section>
+
+<section class="post-list" aria-label="최신 글">
+  <h2 class="section-title">최신 글</h2>
+  {% for post in site.posts %}
+  <article class="post-card">
+    {% if post.image %}
+    <a class="post-card__thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ post.image | relative_url }}" alt="" loading="lazy">
+    </a>
+    {% endif %}
+    <div class="post-card__body">
+      <div class="post-card__meta">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+        {% if post.categories.size > 0 %}
+        <span class="badge">{{ post.categories | join: " · " }}</span>
+        {% endif %}
+      </div>
+      <h3 class="post-card__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p class="post-card__excerpt">{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 150 }}</p>
+      <a class="post-card__more" href="{{ post.url | relative_url }}">더 읽기 <span aria-hidden="true">→</span></a>
+    </div>
+  </article>
+  {% else %}
+  <p class="empty">아직 발행된 글이 없습니다.</p>
+  {% endfor %}
+</section>

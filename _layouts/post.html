@@ -1,0 +1,62 @@
+---
+layout: default
+---
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="post__header">
+    <div class="post__meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%Y년 %m월 %d일" }}</time>
+      {% if page.categories.size > 0 %}
+      <span class="badge">{{ page.categories | join: " · " }}</span>
+      {% endif %}
+      {% assign chars = content | strip_html | strip | size %}
+      {% assign reading_time = chars | divided_by: 500 | plus: 1 %}
+      <span>약 {{ reading_time }}분 읽기</span>
+    </div>
+    <h1 class="post__title" itemprop="headline">{{ page.title }}</h1>
+    {% if page.description %}
+    <p class="post__desc">{{ page.description }}</p>
+    {% endif %}
+  </header>
+
+  <div class="post__content" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  {% if page.tags.size > 0 %}
+  <footer class="post__footer">
+    <ul class="tag-list" aria-label="태그">
+      {% for tag in page.tags %}<li>#{{ tag }}</li>{% endfor %}
+    </ul>
+  </footer>
+  {% endif %}
+
+  {% if site.google_adsense_id and site.google_adsense_id != "" %}
+  <div class="ad-slot" aria-label="광고">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="{{ site.google_adsense_id }}"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+  {% endif %}
+
+  {% if page.previous or page.next %}
+  <nav class="post-nav" aria-label="이전 글과 다음 글">
+    {% if page.next %}
+    <a class="post-nav__item post-nav__item--prev" href="{{ page.next.url | relative_url }}">
+      <span class="post-nav__label">← 다음 글</span>
+      <span class="post-nav__title">{{ page.next.title }}</span>
+    </a>
+    {% endif %}
+    {% if page.previous %}
+    <a class="post-nav__item post-nav__item--next" href="{{ page.previous.url | relative_url }}">
+      <span class="post-nav__label">이전 글 →</span>
+      <span class="post-nav__title">{{ page.previous.title }}</span>
+    </a>
+    {% endif %}
+  </nav>
+  {% endif %}
+
+  <a class="back-link" href="{{ '/' | relative_url }}">← 글 목록으로 돌아가기</a>
+</article>
