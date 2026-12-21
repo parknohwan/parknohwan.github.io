@@ -110,7 +110,7 @@ A. 공식적으로 접었다는 발표는 없습니다. 다만 12월 20일 기�
 - [스포츠동아 — "다시 시작, 더 많은 기록 쌓겠다"…KIA와 4년 비FA 다년계약](https://sports.donga.com/sports/article/all/20261207/135156950/1)
 - [오마이스타 — 정해영 입대한 날, 전상현과 56억 계약한 KIA](https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003292167)
 - [스포츠서울 — '150SV 투수 이탈' KIA, 2027년 불펜 구성 고민](https://www.sportsseoul.com/news/read/1652316)
-- [스포츠서울 — '폭풍 윈나우 행보' KIA의 마지막 과제는 불펜](https://www.sportsseoul.com/news/1656707)
+- [스포츠서울 — '폭풍 윈나우 행보' KIA의 마지막 과제는 불펜](https://www.sportsseoul.com/news/read/1656707)
 - [스포츠조선 — '4년 56억' KIA 다년계약 체결, 미계약 FA 불펜 기준점 나왔다](https://www.sportschosun.com/baseball/2026-12-07/202612080100046460003462)
 - [마이데일리 — 정해영 공백 누가 메우나, 이범호 감독이 주목한 곽병진](https://sports.news.nate.com/view/20261130n04133)
 - [연합뉴스 — 프로야구 FA 22명 중 미계약자는 9명…성탄 선물 언제쯤](https://www.yna.co.kr/view/AKR20261220030400007)
