@@ -69,7 +69,54 @@ A. 친구가 내 초대 링크로 가입을 마치면 나와 친구 모두 전�
 
 피클이 괜찮아 보이면 아래 링크로 시작해 보세요. 이 링크로 가입을 마치면 나와 친구 모두 전체 초기화 티켓을 받아요. 남은 초대 횟수와 조건은 앱 안 초대 화면에서 확인하는 게 정확해요.
 
-https://pickle.com/i/M9J36MVH6ZV8
+<div class="invite-box">
+  <a class="invite-box__link" href="https://pickle.com/i/M9J36MVH6ZV8" target="_blank" rel="noopener noreferrer">https://pickle.com/i/M9J36MVH6ZV8</a>
+  <button type="button" class="invite-box__copy" data-copy-text="https://pickle.com/i/M9J36MVH6ZV8" data-label="링크 복사" aria-label="초대 링크 복사" onclick="copyInviteLink(this)">링크 복사</button>
+</div>
+<script>
+function copyInviteLink(button) {
+  var text = button.getAttribute('data-copy-text');
+  var label = button.getAttribute('data-label') || '링크 복사';
+
+  function done(ok) {
+    button.textContent = ok ? '복사됨 ✓' : '복사 실패 — 길게 눌러 복사';
+    button.classList.toggle('is-copied', ok);
+    window.setTimeout(function () {
+      button.textContent = label;
+      button.classList.remove('is-copied');
+    }, 2000);
+  }
+
+  function fallback() {
+    var area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.top = '-9999px';
+    area.style.left = '-9999px';
+    document.body.appendChild(area);
+    area.focus();
+    area.select();
+    area.setSelectionRange(0, text.length);
+    var copied = false;
+    try {
+      copied = document.execCommand('copy');
+    } catch (e) {
+      copied = false;
+    }
+    document.body.removeChild(area);
+    done(copied);
+  }
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function () {
+      done(true);
+    }, fallback);
+  } else {
+    fallback();
+  }
+}
+</script>
 
 며칠 써 본 느낌으로는, 피클은 내 일을 통째로 대신하는 도구라기보다 매일 반복되는 작은 확인을 대신해 주는 비서에 가까워요. 일정·시황·경품 응모처럼 정해진 시간에 챙겨야 하는 일부터 맡기면 만족도가 높았어요. 반대로 로그인이 필요한 사이트나 기준을 말로 설명하기 번거로운 일은 아직은 직접 하는 게 빨라요.
 
