@@ -114,5 +114,13 @@ A. 기부 내역은 홈택스로 자동 넘어가지만 반영까지 한두 달 
 - [카카오페이 페이어텐션 — 2026년 고향사랑기부제 연말정산 혜택과 내년 달라지는 점](https://contents.kakaopay.com/contents/2620)
 - [한국경제TV — 올해도 보름 남았다…세금 줄이고 답례품 받는 법](https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160135)
 - [바로인사이트 — 고향사랑기부제 12월 31일 막차 총정리](https://baroinsight.com/hometown-donation-december-gifts-platforms-2026/)
+- [국가법령정보센터 — 고향사랑 기부금에 관한 법률](https://www.law.go.kr/lsInfoP.do?lsId=014170)
+- [행정안전부 — 고향사랑기부제 안내(고향사랑e음)](https://mois.go.kr/frt/sub/a06/b06/hometownLovedonation/screen.do)
+- [행정안전부 보도자료 — 7.8~24일 호우 피해 특별재난지역 선포 (2026-08-07)](https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=128564)
+- [행정안전부 보도자료 — 8.15.~18. 호우 피해 특별재난지역 우선 선포 (2026-08-21)](https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=128944)
+- [행정안전부 보도자료 — 8.15.~18. 호우 피해 특별재난지역 추가 선포 (2026-09-04)](https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=129296)
+- [행정안전부 보도자료 — 8.28.~9.1. 호우 피해 특별재난지역 선포 (2026-09-18)](https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=129569)
+
+확인 기준일: 2026-12-20 (국가법령정보센터·행정안전부 안내 기준)
 
 이전 글도 함께 보시면 좋습니다. [연금저축·IRP 12월 31일 마감…900만 원 채우면 최대 148만 5,000원, 넣기 전 꼭 볼 것들](/posts/pension-irp-tax-credit-deadline-2026/)

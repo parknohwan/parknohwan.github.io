@@ -119,3 +119,10 @@ A. 국세청 홈택스의 연말정산 미리보기는 12월 18일까지 운영�
 - [한국경제TV — 연금 900만 원 채웠는데…연말정산 더 돌려받으려면](https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070095)
 - [데일리 이코노미 — 연금저축·IRP 900만 원 채우면 최대 148만 원 세액공제](https://www.enewstoday.kr/news/articleView.html?idxno=20947)
 - [국세청 홈택스 — 연말정산 미리보기](https://www.hometax.go.kr)
+- [국가법령정보센터 — 소득세법 제59조의3(연금계좌세액공제)](https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%A0%9C59%EC%A1%B0)
+- [국가법령정보센터 — 소득세법 시행령 제118조의2(연금계좌세액공제)](https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C118%EC%A1%B0%EC%9D%982)
+- [국가법령정보센터 — 소득세법 시행령 제118조의3(연금계좌세액공제 한도액 초과납입금 등의 해당 연도 납입금으로의 전환 특례)](https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C118%EC%A1%B0%EC%9D%983)
+- [국가법령정보센터 — 조세특례제한법 제91조의18(개인종합자산관리계좌에 대한 과세특례)](https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95/%EC%A0%9C91%EC%A1%B0%EC%9D%9818)
+- [국세청 — 연말정산 종합 안내(연금계좌 세액공제)](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304)
+
+확인 기준일: 2026-12-19 (국가법령정보센터·국세청 안내 기준)

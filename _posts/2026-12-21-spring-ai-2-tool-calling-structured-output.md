@@ -144,15 +144,16 @@ spring:
       genai:
         api-key: ${GEMINI_API_KEY}
         chat:
-          options:
-            model: gemini-3.5-flash-lite
-            temperature: 0.2
+          model: gemini-3.5-flash-lite
+          temperature: 0.2
     tools:
       throw-exception-on-error: false
       limits:
         max-calls-per-tool-default: 5
         max-total-tool-calls: 10
 ```
+
+Spring AI 2.0에서는 `chat.options` 세그먼트가 제거되어 `spring.ai.google.genai.chat.model`처럼 바로 모델과 temperature를 지정합니다. 1.x에서 쓰던 `.options` 키는 2.0에서 deprecated 별칭으로만 남아 있어 새 설정에는 쓰지 않는 편이 좋습니다.
 
 `throw-exception-on-error: false`는 기본값이지만, 런타임 예외의 메시지가 모델에게 그대로 전달된다는 점을 잊으면 안 됩니다. DB 접속 문자열이나 내부 식별자가 예외 메시지에 섞여 외부 API로 나가지 않도록, 도구 메서드 안에서 예외를 잡아 안전한 문구로 바꿔 반환하거나 별도 예외 타입을 쓰는 편이 좋습니다. 체크 예외와 `Error`는 설정과 무관하게 다시 던져집니다.
 
