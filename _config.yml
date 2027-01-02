@@ -41,4 +41,4 @@ exclude:
 
 # Google AdSense: 승인 후 발급받은 게시자 ID(ca-pub-...)를 입력하면
 # 광고 스크립트와 본문 광고 단위가 자동으로 삽입됩니다.
-google_adsense_id: ""
+google_adsense_id: "ca-pub-9291864438579012"
